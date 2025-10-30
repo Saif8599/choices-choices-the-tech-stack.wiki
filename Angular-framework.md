@@ -41,6 +41,11 @@ Met rekenkracht wordt bedoeld: hoe veel processing power er nodig is van het dev
 | Gebruikers met gemiddelde devices | Enkele jaren oude smartphones, standaard laptops | Merkbare vertraging bij complexe applicaties | Basis optimalisatie aanbevolen |
 | Gebruikers met beperktere devices | Oudere smartphones, budget devices, verouderde laptops | Duidelijke prestatieproblemen, langzame laadtijden | Uitgebreide optimalisatie vereist |
 
+### Toegankelijkheid
+**WCAG**
+- Screen Readers: Goede ondersteuning via ARIA attributes
+- Keyboard Navigation: Volledige bediening mogelijk
+- Focus Management: Automatisch focus beheer bij navigatie
 
 ## Developer Experience (DX)
 
