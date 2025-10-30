@@ -49,4 +49,38 @@ Met rekenkracht wordt bedoeld: hoe veel processing power er nodig is van het dev
 
 ## Developer Experience (DX)
 
+### Installatie
+- Node.js - versie 20.19.0 of nieuwer
+- Tekst editor - Wij raden Visual Studio Code aan
+- Terminal - Vereist voor het uitvoeren van Angular CLI commando's
+- Development Tool - Voor een verbeterde development workflow raden wij de Angular Language Service aan
+
+### Angular (het framework)
+**Wat het is:** Het eigenlijke framework voor het bouwen van applicaties. Je kunt Angular gewoon gebruiken via npm packages.
+
+```javascript
+npm install @angular/core @angular/common @angular/platform-browser
+```
+
+### Angular CLI (de tool)
+**Wat het is:** Een command-line tool die het ontwikkelen gemakkelijker maakt. Het is handig om de Angular CLI globaal te installeren voor een betere development experience:
+
+```javascript
+npm install -g @angular/cli
+```
+
+Met de Angular CLI kun je:
+
+- Nieuwe projecten genereren (`ng new`)
+- Components en services aanmaken (`ng generate`)
+- De development server starten (`ng serve`)
+- Production builds maken (`ng build`)
+
+### Project Structuur
+Wanneer je een Angular project aanmaakt met `ng new <project-name>`, wordt er een gestandaard projectstructuur gegenereerd:
+
+<img width="648" height="380" alt="image" src="https://github.com/user-attachments/assets/3cfbfc95-f08c-4556-ade4-4eca7ea0ffa4" />
+
+
+
 ## Content Management Experience (CMX)
