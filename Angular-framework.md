@@ -9,3 +9,9 @@
 - **Type**: Framework
 - **Taal**: TypeScript
 - **Architectuur**: Component-based
+
+## User Experience (UX)
+
+## Developer Experience (DX)
+
+## Content Management Experience (CMX)
