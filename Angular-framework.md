@@ -84,3 +84,8 @@ Wanneer je een Angular project aanmaakt met `ng new <project-name>`, wordt er ee
 
 
 ## Content Management Experience (CMX)
+
+## Links
+
+- [Installation](https://angular.dev/installation)
+- [Accessibility](https://angular.dev/best-practices/a11y)
