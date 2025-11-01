@@ -1,5 +1,3 @@
-# Angular Framework
-
 ## Overzicht
 
 **Angular** is een platform en framework voor het bouwen van client-side applicaties met HTML, TypeScript en CSS.
