@@ -88,7 +88,7 @@ Wanneer je een Angular project aanmaakt met `ng new <project-name>`, wordt er ee
 
 ## Content Management Experience (CMX)
 ### Doel
-Onderzoeken hoe prettig het is voor developers om met Angular te werken.
+Onderzoeken hoe content beheerders kunnen werken met een CMS dat gekoppeld is aan Angular.
 
 ## Links
 
