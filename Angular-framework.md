@@ -9,6 +9,9 @@
 - **Architectuur**: Component-based
 
 ## User Experience (UX)
+### Doel
+Onderzoeken hoe de gebruikerservaring is bij het gebruik van een website die met Angular is gebouwd.
+
 ### Doelgroep 
 
 **Gebruikers (Mobile First)**
@@ -46,6 +49,8 @@ Met rekenkracht wordt bedoeld: hoe veel processing power er nodig is van het dev
 - Focus Management: Automatisch focus beheer bij navigatie
 
 ## Developer Experience (DX)
+### Doel
+Onderzoeken hoe prettig het is voor developers om met Angular te werken.
 
 ### Installatie
 - Node.js - versie 20.19.0 of nieuwer
@@ -82,6 +87,8 @@ Wanneer je een Angular project aanmaakt met `ng new <project-name>`, wordt er ee
 
 
 ## Content Management Experience (CMX)
+### Doel
+Onderzoeken hoe prettig het is voor developers om met Angular te werken.
 
 ## Links
 
