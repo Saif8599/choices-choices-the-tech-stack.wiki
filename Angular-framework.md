@@ -99,3 +99,4 @@ Onderzoeken hoe content beheerders kunnen werken met een CMS dat gekoppeld is aa
 
 - [Installation](https://angular.dev/installation)
 - [Accessibility](https://angular.dev/best-practices/a11y)
+- [Implementing Three.js with Angular CLI](https://dev.to/renancferro/understanding-and-implementing-threejs-with-angular-and-creating-a-3d-animation-3eea)
