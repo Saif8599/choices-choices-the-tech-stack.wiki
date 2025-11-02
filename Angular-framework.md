@@ -48,6 +48,10 @@ Met rekenkracht wordt bedoeld: hoe veel processing power er nodig is van het dev
 - Keyboard Navigation: Volledige bediening mogelijk
 - Focus Management: Automatisch focus beheer bij navigatie
 
+### Conclusie
+> Met Angular bouw je snelle, responsieve applicaties dankzij de ingebouwde optimalisaties. Het framework maakt progressive web apps mogelijk en heeft sterke accessibility-opties, perfect voor onze diverse gebruikers.
+
+
 ## Developer Experience (DX)
 ### Doel
 Onderzoeken hoe prettig het is voor developers om met Angular te werken.
@@ -84,7 +88,8 @@ Wanneer je een Angular project aanmaakt met `ng new <project-name>`, wordt er ee
 
 <img width="648" height="380" alt="image" src="https://github.com/user-attachments/assets/3cfbfc95-f08c-4556-ade4-4eca7ea0ffa4" />
 
-
+### Conclusie
+> Development gaat vlot met Angular's CLI en vaste structuur. TypeScript zorgt voor stabiele code en betere team samenwerking.
 
 ## Content Management Experience (CMX)
 ### Doel
