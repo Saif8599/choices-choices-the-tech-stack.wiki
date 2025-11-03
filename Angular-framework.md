@@ -101,23 +101,73 @@ Onderzoeken hoe ontwikkelaars componenten kunnen beheren, organiseren en hergebr
 Standalone betekent dat een Angular component "op zichzelf staat".
 
 - **Zonder standalone:** Componenten moeten geregistreerd worden in een `NgModule`
-- **Met standalone:** Componenten registern zichzelf en beheren hun eigen imports
+- **Met standalone:** Componenten registeren zichzelf en beheren hun eigen imports
 
-**Versie geschiedenis:**
-- Angular 2-13: Alleen NgModule components (oude manier)
-- Angular 14+: Standalone components geïntroduceerd (NIEUW)
-- Angular 15-17: Standalone wordt de aanbevolen aanpak
+**Elke component moet hebben:**
 
-Every component must have:
+- Een TypeScript class met gedrag zoals het afhandelen van gebruikersinput en data ophalen van een server
+- Een HTML template dat bepaalt wat gerenderd wordt in de DOM
+- Een [CSS selector](https://developer.mozilla.org/docs/Learn/CSS/Building_blocks/Selectors) die definieert hoe de component gebruikt wordt in HTML
 
-- A TypeScript class with behaviors such as handling user input and fetching data from a server
-- An HTML template that controls what renders into the DOM
-- A [CSS selector](https://developer.mozilla.org/docs/Learn/CSS/Building_blocks/Selectors) that defines how the component is used in HTML
+<img width="232" height="208" alt="image" src="https://github.com/user-attachments/assets/a7eb0049-d2a1-42a0-9932-d009777f25f6" />
 
 **Versie geschiedenis:**
 - Angular 2-13: Alleen `NgModule` components (oude manier)
 - Angular 14+: Standalone components geïntroduceerd (NIEUW)
 - Angular 15-20+: Standalone wordt de aanbevolen aanpak
+
+### Componenten Gebruiken en Wijzigen
+
+```bash
+# Nieuwe component aanmaken
+ng g c components/text-block
+```
+
+#### Componenten Gebruiken in Andere Components
+ ```javascript
+// In je parent component
+import { TextBlock } from '../components/text-block/text-block';
+
+@Component({
+  selector: 'app-parent',
+  imports: [TextBlock],  // Eenvoudig importeren
+  template: `
+    <app-text-block></app-text-block>
+  `
+})
+```
+
+#### Componenten Aanpassen met Inputs
+ ```javascript
+// Component definiëren
+@Component({
+  selector: 'app-text-block',
+  template: `<p>{{ text }}</p>`
+})
+export class TextBlock {
+  @Input() text: string = 'Standaard tekst';
+}
+
+// Component gebruiken
+<app-text-block text="Mijn aangepaste tekst!"></app-text-block>
+```
+
+#### Hergebruik door Custom Properties
+ ```html
+<!-- Drie verschillende looks, zelfde component -->
+<app-text-block 
+  content="Kleine tekst" 
+  size="small" 
+  color="red">
+</app-text-block>
+
+<app-text-block 
+  content="Grote titel" 
+  size="large" 
+  color="blue" 
+  [bold]="true">
+</app-text-block>
+```
 
 ## Links
 - [Installation](https://angular.dev/installation)
