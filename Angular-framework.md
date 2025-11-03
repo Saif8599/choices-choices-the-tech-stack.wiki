@@ -116,11 +116,11 @@ Standalone betekent dat een Angular component "op zichzelf staat".
 - Angular 14+: Standalone components geïntroduceerd (NIEUW)
 - Angular 15-20+: Standalone wordt de aanbevolen aanpak
 
-### Componenten Gebruiken en Wijzigen
+#### Componenten Gebruiken en Wijzigen
 
 ```bash
 # Nieuwe component aanmaken
-ng g c components/text-block
+ng g c components/text-block --standalone
 ```
 
 #### Componenten Gebruiken in Andere Components
@@ -168,6 +168,10 @@ export class TextBlock {
   [bold]="true">
 </app-text-block>
 ```
+
+### Conclusie
+
+> Angular's CMX maakt componenten beheren makkelijk: maak één component, gebruik 'm overal. Vanaf Angular 17+ is standalone de **aanbevolen** aanpak, maar je moet nog steeds `--standalone` toevoegen bij het genereren. Inputs = makkelijk aanpassen. Zelfs complexe dingen zoals Three.js worden simpel in te zetten.
 
 ## Links
 - [Installation](https://angular.dev/installation)
