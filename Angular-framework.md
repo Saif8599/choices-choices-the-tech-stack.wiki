@@ -93,10 +93,33 @@ Wanneer je een Angular project aanmaakt met `ng new <project-name>`, wordt er ee
 
 ## Content Management Experience (CMX)
 ### Doel
-Onderzoeken hoe content beheerders kunnen werken met een CMS dat gekoppeld is aan Angular.
+Onderzoeken hoe ontwikkelaars componenten kunnen beheren, organiseren en hergebruiken in grote Angular projecten.
+
+### Components
+
+#### Standalone Components
+Standalone betekent dat een Angular component "op zichzelf staat".
+
+- **Zonder standalone:** Componenten moeten geregistreerd worden in een `NgModule`
+- **Met standalone:** Componenten registern zichzelf en beheren hun eigen imports
+
+**Versie geschiedenis:**
+- Angular 2-13: Alleen NgModule components (oude manier)
+- Angular 14+: Standalone components geïntroduceerd (NIEUW)
+- Angular 15-17: Standalone wordt de aanbevolen aanpak
+
+Every component must have:
+
+- A TypeScript class with behaviors such as handling user input and fetching data from a server
+- An HTML template that controls what renders into the DOM
+- A [CSS selector](https://developer.mozilla.org/docs/Learn/CSS/Building_blocks/Selectors) that defines how the component is used in HTML
+
+**Versie geschiedenis:**
+- Angular 2-13: Alleen `NgModule` components (oude manier)
+- Angular 14+: Standalone components geïntroduceerd (NIEUW)
+- Angular 15-20+: Standalone wordt de aanbevolen aanpak
 
 ## Links
-
 - [Installation](https://angular.dev/installation)
 - [Accessibility](https://angular.dev/best-practices/a11y)
 - [Implementing Three.js with Angular CLI](https://dev.to/renancferro/understanding-and-implementing-threejs-with-angular-and-creating-a-3d-animation-3eea)
